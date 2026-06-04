@@ -14,9 +14,13 @@ An interactive Java Swing application for learning Red-Black Tree insertion and 
 
 
 ![Main window](screenshots/main.png)
-![Recoloring step](screenshots/case1_recolor.png)
-![Rotation step](screenshots/case3_rotate.png)
+*The final state after inserting 10, 20, 30, 15, 25. The tree is balanced with 20 as the black root, demonstrating how RBT automatically maintains structure through recoloring and rotations.*
 
+![Recoloring step](screenshots/case1_recolor.png)
+*Case 1 fix-up in action: inserting 15 triggers a recoloring. The uncle (30, blue ring) is red, so the parent and uncle are painted black and the grandparent (20, orange ring) turns red — preserving black-height without any rotation.*
+
+![Rotation step](screenshots/case2_rotate.png)
+*Case 2 fix-up while inserting 25: the node (25, gold ring) is the RIGHT child of its red parent (20), creating an "elbow" shape. A left rotation on the parent straightens the path, converting it into a Case 3 — after which a single right rotation and recolor will fully resolve the violation.*
 
 ---
 
