@@ -5,20 +5,18 @@ An interactive Java Swing application for learning Red-Black Tree insertion and 
 ---
 
 ## 📸 Screenshots
-
+<!-- 
 > **Replace the placeholders below with your own screenshots.**
 > Suggested shots:
 > - **Screenshot 1** — The main window after inserting a few nodes (e.g. 10, 20, 30)
 > - **Screenshot 2** — A Case 1 recoloring step mid fix-up (uncle highlighted in blue, grandparent in orange)
-> - **Screenshot 3** — A Case 3 rotation step with the explanation panel visible on the right
+> - **Screenshot 3** — A Case 3 rotation step with the explanation panel visible on the right -->
 
-```
+
 ![Main window](screenshots/main.png)
 ![Recoloring step](screenshots/case1_recolor.png)
 ![Rotation step](screenshots/case3_rotate.png)
-```
 
-> Create a `screenshots/` folder next to `RBTreeVisualizer.jar` and drop your images there, then the links above will work automatically in GitHub.
 
 ---
 
