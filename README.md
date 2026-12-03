@@ -2,6 +2,10 @@
 
 An interactive Java Swing application for learning Red-Black Tree insertion and fix-up operations through step-by-step visualization.
 
+## Community Translations
+
+- 🇧🇷 **Brazilian Portuguese** – [arvore-rubro-negra-visualizador-pt-br](https://github.com/iamgustavodev/arvore-rubro-negra-visualizador-pt-br) by Gustavo Silva Mesquita
+
 ---
 
 ## 📸 Screenshots
